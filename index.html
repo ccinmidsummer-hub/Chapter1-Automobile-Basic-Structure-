@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 1 汽车基本结构 - 专业英语词汇训练</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0a0f1e;--card:#101832;--card2:#162040;--border:#1e3465;--accent:#3d9aff;--accent2:#f97316;--green:#22c55e;--red:#ef4444;--yellow:#fbbf24;--text:#eef1f8;--text2:#8da0c4;--text3:#5570a0;--glow:rgba(61,154,255,.08)}
+body{background:var(--bg);background-image:radial-gradient(ellipse at 20% 0%,rgba(61,154,255,.06) 0%,transparent 60%),radial-gradient(ellipse at 80% 100%,rgba(249,115,22,.05) 0%,transparent 60%);color:var(--text);font-family:'Noto Sans SC','Segoe UI',sans-serif;min-height:100vh;padding-bottom:40px}
+.hd{text-align:center;padding:22px 16px 10px}
+.hd h1{font-size:26px;font-weight:700;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hd p{color:var(--text3);font-size:14px;margin-top:4px}
+.tabs{display:flex;gap:6px;padding:8px 12px;overflow-x:auto;-webkit-overflow-scrolling:touch}.tabs::-webkit-scrollbar{display:none}
+.tb{flex-shrink:0;padding:9px 16px;border:1px solid var(--border);border-radius:10px;background:var(--card);color:var(--text2);cursor:pointer;font-size:14px;font-family:inherit;transition:all .15s;white-space:nowrap}
+.tb:hover,.tb.on{background:linear-gradient(135deg,var(--accent),#2563eb);border-color:var(--accent);color:#fff;box-shadow:0 2px 12px rgba(61,154,255,.2)}
+.tb2{padding:6px 12px;font-size:13px;border-radius:8px}
+.tb2.on{background:linear-gradient(135deg,var(--accent2),#ea580c);border-color:var(--accent2);box-shadow:0 2px 10px rgba(249,115,22,.15)}
+.ct{max-width:640px;margin:0 auto;padding:12px 16px}
+.cd{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px;box-shadow:0 6px 24px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.03)}
+.pb{height:5px;border-radius:3px;background:var(--card2);margin-bottom:16px;overflow:hidden}
+.pf{height:100%;border-radius:3px;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .3s}
+.mt{display:flex;justify-content:space-between;color:var(--text3);font-size:13px;margin-bottom:8px}
+.tg{display:inline-block;padding:3px 10px;border-radius:16px;font-size:11px;background:rgba(249,115,22,.12);border:1px solid rgba(249,115,22,.25);color:var(--accent2)}
+.sp{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--card2),var(--card));border:1px solid var(--border);transition:all .2s;font-size:20px}
+.sp:hover{background:linear-gradient(135deg,var(--accent),#2563eb);border-color:var(--accent);box-shadow:0 0 16px rgba(61,154,255,.3);transform:scale(1.05)}
+.sps{width:36px;height:36px;font-size:15px}
+.bt{padding:11px 24px;border:1px solid var(--border);border-radius:10px;background:var(--card);color:var(--text);cursor:pointer;font-size:15px;font-family:inherit;transition:all .15s}
+.bt:hover{border-color:var(--accent);background:var(--card2)}
+.bt:disabled{opacity:.3;cursor:default}
+.bp{background:linear-gradient(135deg,var(--accent),#2563eb);border-color:var(--accent);color:#fff;box-shadow:0 2px 10px rgba(61,154,255,.2)}.bp:hover{box-shadow:0 4px 16px rgba(61,154,255,.3)}
+.br{display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap}
+.ip{background:var(--bg);border:2px solid var(--border);border-radius:12px;padding:14px 18px;color:var(--text);font-size:22px;width:100%;max-width:400px;outline:none;font-family:inherit;text-align:center;letter-spacing:1px}
+.ip:focus{border-color:var(--accent);box-shadow:0 0 0 4px rgba(61,154,255,.12)}
+.ph{color:var(--accent);font-size:18px;font-style:italic}
+.cn{color:var(--accent2);font-weight:600}
+.ex{color:#c8d4e8;font-size:16px;line-height:1.8}
+.exc{color:var(--text2);font-size:14px}
+.og{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+.op{padding:14px 18px;border:2px solid var(--border);border-radius:12px;background:var(--card2);cursor:pointer;font-size:17px;transition:all .12s;text-align:left}
+.op:hover{border-color:var(--accent);background:#142050}
+.op.ok{border-color:var(--green);background:#14532d;color:#bbf7d0}
+.op.no{border-color:var(--red);background:#450a0a;color:#fca5a5}
+.op.dis{pointer-events:none}
+.rok{color:var(--green);font-size:22px;font-weight:700;text-align:center;margin-top:14px}
+.rno{color:var(--red);font-size:20px;font-weight:700;text-align:center;margin-top:14px}
+.rans{color:var(--text2);font-size:16px;text-align:center;margin-top:6px}
+.sb{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:16px;margin:12px 0;font-size:17px;line-height:1.8}
+.ri{display:flex;align-items:center;gap:12px;padding:11px 16px;flex-wrap:wrap}
+.rw{font-weight:600;font-size:17px;min-width:110px}
+.rp{color:var(--accent);font-size:14px;font-style:italic;min-width:90px}
+.rc{color:var(--accent2);font-size:15px;flex:1;min-width:80px}
+.ft{text-align:center;padding:20px;color:var(--text3);font-size:12px}
+@media(max-width:480px){.cd{padding:20px 16px}.tb{padding:7px 12px;font-size:13px}}
+</style>
+</head>
+<body>
+<div class="hd">
+<h1>🚗 Chapter 1 · Automobile Basic Structure</h1>
+<p>汽车专业英语词汇训练 — 9大模式 · 课堂投屏专用大字版</p>
+</div>
+<div class="tabs" id="mBar"></div>
+<div class="tabs" id="cBar"></div>
+<div class="ct" id="app"></div>
+<div class="ft" id="ft"></div>
+
+<script>
+const W=[
+// === 1.1 Engine ===
+{w:"engine",p:"/ˈendʒɪn/",c:"发动机",e:"The engine is the heart of the automobile.",t:"发动机是汽车的心脏。",g:"1.1 Engine"},
+{w:"automobile",p:"/ˈɔːtəməbiːl/",c:"汽车",e:"This automobile uses a petrol engine.",t:"这辆汽车使用汽油发动机。",g:"1.1 Engine"},
+{w:"motivation",p:"/ˌməʊtɪˈveɪʃn/",c:"动力",e:"The engine provides motivation for the car.",t:"发动机为汽车提供动力。",g:"1.1 Engine"},
+{w:"fuel-air mixture",p:"/fjuːl eə ˈmɪkstʃə/",c:"可燃混合气",e:"The fuel-air mixture goes into the cylinder.",t:"可燃混合气进入气缸。",g:"1.1 Engine"},
+{w:"mechanical energy",p:"/mɪˈkænɪkl ˈenədʒi/",c:"机械能",e:"The engine changes heat into mechanical energy.",t:"发动机把热能转化为机械能。",g:"1.1 Engine"},
+{w:"start-up",p:"/ˈstɑːtʌp/",c:"启动",e:"This engine has a quick start-up in winter.",t:"这台发动机在冬天启动很快。",g:"1.1 Engine"},
+{w:"maintenance",p:"/ˈmeɪntənəns/",c:"维护；保养",e:"Good maintenance keeps the engine in good condition.",t:"良好的保养能让发动机保持良好状态。",g:"1.1 Engine"},
+{w:"petrol engine",p:"/ˈpetrəl ˈendʒɪn/",c:"汽油发动机",e:"A petrol engine has two assemblies and five systems.",t:"汽油发动机有两大总成和五大系统。",g:"1.1 Engine"},
+{w:"diesel engine",p:"/ˈdiːzl ˈendʒɪn/",c:"柴油发动机",e:"A diesel engine does not use an ignition system in the same way.",t:"柴油发动机不以同样的方式使用点火系统。",g:"1.1 Engine"},
+{w:"crankshaft",p:"/ˈkræŋkʃɑːft/",c:"曲轴",e:"The crankshaft changes piston motion into rotation.",t:"曲轴把活塞运动变成旋转运动。",g:"1.1 Engine"},
+{w:"connecting rod",p:"/kəˈnektɪŋ rɒd/",c:"连杆",e:"The connecting rod links the piston to the crankshaft.",t:"连杆把活塞和曲轴连接起来。",g:"1.1 Engine"},
+{w:"valve train assembly",p:"/vælv treɪn/",c:"配气机构",e:"The valve train assembly opens and closes the valves in time.",t:"配气机构及时开启和关闭气门。",g:"1.1 Engine"},
+{w:"piston",p:"/ˈpɪstən/",c:"活塞",e:"The piston moves because of combustion.",t:"活塞因为燃烧而运动。",g:"1.1 Engine"},
+{w:"piston ring",p:"/ˈpɪstən rɪŋ/",c:"活塞环",e:"A piston ring helps seal the cylinder.",t:"活塞环有助于密封气缸。",g:"1.1 Engine"},
+{w:"cylinder",p:"/ˈsɪlɪndə(r)/",c:"气缸",e:"The piston moves up and down in the cylinder.",t:"活塞在气缸内上下运动。",g:"1.1 Engine"},
+{w:"valve",p:"/vælv/",c:"阀门；气门",e:"The valve opens and closes at the right time.",t:"气门在正确的时间开启和关闭。",g:"1.1 Engine"},
+{w:"valve spring",p:"/vælv sprɪŋ/",c:"气门弹簧",e:"The valve spring helps the valve return to its position.",t:"气门弹簧帮助气门回到原位。",g:"1.1 Engine"},
+{w:"timing belt",p:"/ˈtaɪmɪŋ belt/",c:"正时皮带",e:"The timing belt connects engine parts in the right order.",t:"正时皮带按正确顺序连接发动机部件。",g:"1.1 Engine"},
+{w:"camshaft",p:"/ˈkæmʃɑːft/",c:"凸轮轴",e:"The camshaft controls valve movement.",t:"凸轮轴控制气门运动。",g:"1.1 Engine"},
+{w:"fuel tank",p:"/fjuːl tæŋk/",c:"油箱",e:"The fuel tank stores fuel for the engine.",t:"油箱为发动机储存燃油。",g:"1.1 Engine"},
+{w:"fuel pump",p:"/fjuːl pʌmp/",c:"燃油泵",e:"The fuel pump sends fuel to the engine.",t:"燃油泵把燃油输送到发动机。",g:"1.1 Engine"},
+{w:"fuel filter",p:"/fjuːl ˈfɪltə/",c:"燃油滤清器",e:"The fuel filter keeps dirt out of the fuel system.",t:"燃油滤清器防止杂质进入燃油系统。",g:"1.1 Engine"},
+{w:"fuel injector",p:"/fjuːl ɪnˈdʒektə/",c:"喷油器",e:"The fuel injector sprays fuel into the engine.",t:"喷油器把燃油喷入发动机。",g:"1.1 Engine"},
+{w:"lubricating system",p:"/ˈluːbrɪkeɪtɪŋ/",c:"润滑系统",e:"The lubricating system sends oil to moving parts.",t:"润滑系统把机油输送到运动部件。",g:"1.1 Engine"},
+{w:"oil pump",p:"/ɔɪl pʌmp/",c:"机油泵",e:"The oil pump circulates oil in the engine.",t:"机油泵使机油在发动机内循环。",g:"1.1 Engine"},
+{w:"cooling system",p:"/ˈkuːlɪŋ ˈsɪstəm/",c:"冷却系统",e:"The cooling system keeps the engine at the right temperature.",t:"冷却系统让发动机保持合适温度。",g:"1.1 Engine"},
+{w:"radiator",p:"/ˈreɪdieɪtə(r)/",c:"散热器",e:"The radiator helps remove heat from the engine.",t:"散热器帮助发动机散热。",g:"1.1 Engine"},
+{w:"thermostat",p:"/ˈθɜːməstæt/",c:"节温器",e:"The thermostat controls coolant flow.",t:"节温器控制冷却液流动。",g:"1.1 Engine"},
+{w:"ignition system",p:"/ɪɡˈnɪʃn ˈsɪstəm/",c:"点火系统",e:"The ignition system creates a spark for the engine.",t:"点火系统为发动机产生火花。",g:"1.1 Engine"},
+{w:"spark plug",p:"/spɑːk plʌɡ/",c:"火花塞",e:"The spark plug ignites the air-fuel mixture.",t:"火花塞点燃可燃混合气。",g:"1.1 Engine"},
+{w:"starting system",p:"/ˈstɑːtɪŋ ˈsɪstəm/",c:"启动系统",e:"The starting system helps the engine start smoothly.",t:"启动系统帮助发动机平稳启动。",g:"1.1 Engine"},
+{w:"starter motor",p:"/ˈstɑːtə ˈməʊtə/",c:"起动机",e:"The starter motor turns the crankshaft at the beginning.",t:"起动机在开始时带动曲轴转动。",g:"1.1 Engine"},
+{w:"flywheel",p:"/ˈflaɪwiːl/",c:"飞轮",e:"The flywheel helps the engine run smoothly.",t:"飞轮有助于发动机平稳运转。",g:"1.1 Engine"},
+{w:"gasoline",p:"/ˈɡæsəliːn/",c:"汽油",e:"Gasoline burns quickly in the cylinder.",t:"汽油在气缸内快速燃烧。",g:"1.1 Engine"},
+{w:"diesel",p:"/ˈdiːzl/",c:"柴油",e:"Diesel is often used in heavy vehicles.",t:"柴油常用于重型车辆。",g:"1.1 Engine"},
+{w:"mechanism",p:"/ˈmekənɪzəm/",c:"机构；原理",e:"This mechanism is simple and easy to understand.",t:"这个机构很简单，容易理解。",g:"1.1 Engine"},
+{w:"repetitive",p:"/rɪˈpetətɪv/",c:"重复的",e:"Engine work is a repetitive process.",t:"发动机工作是一个重复的过程。",g:"1.1 Engine"},
+{w:"internal combustion engine",p:"/ɪnˈtɜːnl kəmˈbʌstʃən/",c:"内燃机",e:"Most modern cars use an internal combustion engine.",t:"大多数现代汽车使用内燃机。",g:"1.1 Engine"},
+{w:"cylinder block",p:"/ˈsɪlɪndə blɒk/",c:"气缸体",e:"The cylinder block supports many engine parts.",t:"气缸体支撑很多发动机部件。",g:"1.1 Engine"},
+{w:"cylinder head",p:"/ˈsɪlɪndə hed/",c:"气缸盖",e:"The cylinder head is above the cylinder block.",t:"气缸盖位于气缸体上方。",g:"1.1 Engine"},
+{w:"oil pan",p:"/ɔɪl pæn/",c:"油底壳",e:"The oil pan holds engine oil.",t:"油底壳储存发动机机油。",g:"1.1 Engine"},
+{w:"compression stroke",p:"/kəmˈpreʃn strəʊk/",c:"压缩冲程",e:"Air is compressed in the compression stroke.",t:"空气在压缩冲程中被压缩。",g:"1.1 Engine"},
+{w:"power stroke",p:"/ˈpaʊə strəʊk/",c:"工作冲程",e:"The engine produces force in the power stroke.",t:"发动机在工作冲程中产生动力。",g:"1.1 Engine"},
+{w:"intake stroke",p:"/ˈɪnteɪk strəʊk/",c:"进气冲程",e:"Fresh air enters during the intake stroke.",t:"新鲜空气在进气冲程进入。",g:"1.1 Engine"},
+{w:"exhaust stroke",p:"/ɪɡˈzɔːst strəʊk/",c:"排气冲程",e:"Waste gas leaves in the exhaust stroke.",t:"废气在排气冲程排出。",g:"1.1 Engine"},
+{w:"intake valve",p:"/ˈɪnteɪk vælv/",c:"进气门",e:"The intake valve lets the mixture enter the cylinder.",t:"进气门让混合气进入气缸。",g:"1.1 Engine"},
+{w:"exhaust valve",p:"/ɪɡˈzɔːst vælv/",c:"排气门",e:"The exhaust valve lets waste gas go out.",t:"排气门让废气排出。",g:"1.1 Engine"},
+// === 1.2 Chassis ===
+{w:"chassis",p:"/ˈʃæsi/",c:"底盘",e:"The chassis is a basic part of every vehicle.",t:"底盘是每辆车的基本部分。",g:"1.2 Chassis"},
+{w:"vehicle",p:"/ˈviːəkl/",c:"车辆",e:"The vehicle runs smoothly on the road.",t:"车辆在路上平稳行驶。",g:"1.2 Chassis"},
+{w:"power train system",p:"/ˈpaʊə treɪn/",c:"传动系统",e:"The power train system sends power to the wheels.",t:"传动系统把动力传到车轮。",g:"1.2 Chassis"},
+{w:"suspension system",p:"/səˈspenʃn ˈsɪstəm/",c:"悬架系统",e:"The suspension system reduces shock from the road.",t:"悬架系统减小来自路面的冲击。",g:"1.2 Chassis"},
+{w:"steering system",p:"/ˈstɪərɪŋ ˈsɪstəm/",c:"转向系统",e:"The steering system helps the car turn.",t:"转向系统帮助汽车转弯。",g:"1.2 Chassis"},
+{w:"brake system",p:"/breɪk ˈsɪstəm/",c:"制动系统",e:"The brake system helps the vehicle stop safely.",t:"制动系统帮助车辆安全停车。",g:"1.2 Chassis"},
+{w:"clutch",p:"/klʌtʃ/",c:"离合器",e:"The clutch connects and disconnects engine power.",t:"离合器连接和切断发动机动力。",g:"1.2 Chassis"},
+{w:"transmission",p:"/trænzˈmɪʃn/",c:"变速器",e:"The transmission changes speed and torque.",t:"变速器改变速度和扭矩。",g:"1.2 Chassis"},
+{w:"torque",p:"/tɔːk/",c:"扭矩",e:"More torque helps the car move faster.",t:"更大的扭矩有助于汽车更快行驶。",g:"1.2 Chassis"},
+{w:"differential",p:"/ˌdɪfəˈrenʃl/",c:"差速器",e:"The differential allows the wheels to turn at different speeds.",t:"差速器允许车轮以不同速度转动。",g:"1.2 Chassis"},
+{w:"driving axle",p:"/ˈdraɪvɪŋ ˈæksəl/",c:"驱动桥",e:"The driving axle carries power to the wheels.",t:"驱动桥把动力传递到车轮。",g:"1.2 Chassis"},
+{w:"axle",p:"/ˈæksəl/",c:"车轴",e:"The axle supports the wheel.",t:"车轴支撑车轮。",g:"1.2 Chassis"},
+{w:"spring",p:"/sprɪŋ/",c:"弹簧",e:"The spring supports the vehicle weight.",t:"弹簧支撑车辆重量。",g:"1.2 Chassis"},
+{w:"shock absorber",p:"/ʃɒk əbˈzɔːbə/",c:"减震器",e:"The shock absorber makes the ride smoother.",t:"减震器让行驶更平稳。",g:"1.2 Chassis"},
+{w:"steering wheel",p:"/ˈstɪərɪŋ wiːl/",c:"方向盘",e:"The driver turns the steering wheel to change direction.",t:"驾驶员转动方向盘来改变方向。",g:"1.2 Chassis"},
+{w:"power steering system",p:"/ˈpaʊə ˈstɪərɪŋ/",c:"动力转向系统",e:"A power steering system makes steering easier.",t:"动力转向系统让转向更轻松。",g:"1.2 Chassis"},
+{w:"hydraulic",p:"/haɪˈdrɔːlɪk/",c:"液压的",e:"This car uses a hydraulic brake system.",t:"这辆车使用液压制动系统。",g:"1.2 Chassis"},
+{w:"decelerate",p:"/diˈseləreɪt/",c:"减速",e:"Drivers decelerate before a sharp turn.",t:"驾驶员在急转弯前会减速。",g:"1.2 Chassis"},
+{w:"ABS",p:"/ˌeɪbiːˈes/",c:"防抱死制动系统",e:"ABS helps the car stay stable in emergency braking.",t:"ABS帮助汽车在紧急制动时保持稳定。",g:"1.2 Chassis"},
+{w:"wheel",p:"/wiːl/",c:"车轮",e:"Each wheel should turn smoothly.",t:"每个车轮都应平稳转动。",g:"1.2 Chassis"},
+{w:"tire",p:"/ˈtaɪə/",c:"轮胎",e:"The tire touches the road directly.",t:"轮胎直接接触路面。",g:"1.2 Chassis"},
+{w:"braking distance",p:"/ˈbreɪkɪŋ ˈdɪstəns/",c:"制动距离",e:"ABS can shorten braking distance.",t:"ABS可以缩短制动距离。",g:"1.2 Chassis"},
+{w:"manual transmission",p:"/ˈmænjuəl/",c:"手动变速器",e:"A manual transmission needs the driver to change gears.",t:"手动变速器需要驾驶员换挡。",g:"1.2 Chassis"},
+{w:"automatic transmission",p:"/ˌɔːtəˈmætɪk/",c:"自动变速器",e:"An automatic transmission is easier for beginners.",t:"自动变速器对初学者更容易。",g:"1.2 Chassis"},
+{w:"universal joint",p:"/ˌjuːnɪˈvɜːsl dʒɔɪnt/",c:"万向节",e:"The universal joint allows power to change direction.",t:"万向节让动力改变传递方向。",g:"1.2 Chassis"},
+{w:"disk brake",p:"/dɪsk breɪk/",c:"盘式制动器",e:"A disk brake works well at high speed.",t:"盘式制动器在高速下工作良好。",g:"1.2 Chassis"},
+{w:"drum brake",p:"/drʌm breɪk/",c:"鼓式制动器",e:"Some rear wheels still use a drum brake.",t:"有些后轮仍然使用鼓式制动器。",g:"1.2 Chassis"},
+{w:"master cylinder",p:"/ˈmɑːstə ˈsɪlɪndə/",c:"主缸",e:"The master cylinder sends brake fluid to the wheels.",t:"主缸把制动液输送到车轮。",g:"1.2 Chassis"},
+{w:"steer",p:"/stɪə/",c:"转向；操纵",e:"The driver can steer the car easily.",t:"驾驶员可以轻松操纵汽车转向。",g:"1.2 Chassis"},
+{w:"absorb",p:"/əbˈzɔːb/",c:"吸收",e:"The suspension can absorb road energy.",t:"悬架可以吸收路面能量。",g:"1.2 Chassis"},
+{w:"eliminate",p:"/ɪˈlɪmɪneɪt/",c:"消除；减少",e:"Shock absorbers eliminate part of the road shock.",t:"减震器能减小一部分路面冲击。",g:"1.2 Chassis"},
+// === 1.3 Electrical System ===
+{w:"battery",p:"/ˈbætri/",c:"蓄电池",e:"The battery gives power when the car starts.",t:"蓄电池在汽车启动时提供电能。",g:"1.3 Electric"},
+{w:"generator",p:"/ˈdʒenəreɪtə(r)/",c:"发电机",e:"The generator charges the battery.",t:"发电机给蓄电池充电。",g:"1.3 Electric"},
+{w:"regulator",p:"/ˈreɡjuleɪtə(r)/",c:"调节器",e:"The regulator keeps voltage at the right level.",t:"调节器让电压保持在合适水平。",g:"1.3 Electric"},
+{w:"lighting system",p:"/ˈlaɪtɪŋ ˈsɪstəm/",c:"照明系统",e:"The lighting system helps the driver see the road at night.",t:"照明系统帮助驾驶员在夜间看清道路。",g:"1.3 Electric"},
+{w:"signal system",p:"/ˈsɪɡnəl ˈsɪstəm/",c:"信号系统",e:"The signal system warns other drivers.",t:"信号系统提醒其他驾驶员。",g:"1.3 Electric"},
+{w:"instrument cluster",p:"/ˈɪnstrəmənt ˈklʌstə/",c:"仪表群",e:"The instrument cluster shows important driving information.",t:"仪表群显示重要的行驶信息。",g:"1.3 Electric"},
+{w:"headlamp",p:"/ˈhedlæmp/",c:"前照灯",e:"The headlamp lights the road ahead.",t:"前照灯照亮前方道路。",g:"1.3 Electric"},
+{w:"fog lamp",p:"/fɒɡ læmp/",c:"雾灯",e:"Fog lamps are useful in bad weather.",t:"雾灯在恶劣天气中很有用。",g:"1.3 Electric"},
+{w:"tail lamp",p:"/teɪl læmp/",c:"尾灯",e:"The tail lamp is red at the rear of the car.",t:"尾灯位于车后部，通常是红色。",g:"1.3 Electric"},
+{w:"fuel gauge",p:"/fjuːl ɡeɪdʒ/",c:"燃油表",e:"The fuel gauge shows how much fuel is left.",t:"燃油表显示还剩多少燃油。",g:"1.3 Electric"},
+{w:"temperature gauge",p:"/ˈtemprətʃə ɡeɪdʒ/",c:"温度表",e:"The temperature gauge shows engine temperature.",t:"温度表显示发动机温度。",g:"1.3 Electric"},
+{w:"speedometer",p:"/spiːˈdɒmɪtə(r)/",c:"速度计",e:"The speedometer shows how fast the car is going.",t:"速度计显示汽车行驶速度。",g:"1.3 Electric"},
+{w:"tachometer",p:"/tæˈkɒmɪtə(r)/",c:"转速计",e:"The tachometer shows engine speed.",t:"转速计显示发动机转速。",g:"1.3 Electric"},
+{w:"airbag",p:"/ˈeəbæɡ/",c:"安全气囊",e:"An airbag protects people in an accident.",t:"安全气囊在事故中保护乘员。",g:"1.3 Electric"},
+{w:"air-conditioner",p:"/eə kənˈdɪʃənə/",c:"空调",e:"The air-conditioner keeps the cabin cool.",t:"空调让车内保持凉爽。",g:"1.3 Electric"},
+{w:"horn",p:"/hɔːn/",c:"喇叭",e:"The horn warns people in front of the car.",t:"喇叭提醒汽车前方的人。",g:"1.3 Electric"},
+{w:"gauge",p:"/ɡeɪdʒ/",c:"仪表",e:"This gauge is easy to read.",t:"这个仪表很容易读数。",g:"1.3 Electric"},
+{w:"voltmeter",p:"/ˈvəʊltmiːtə(r)/",c:"电压表",e:"The voltmeter checks battery voltage.",t:"电压表检查蓄电池电压。",g:"1.3 Electric"},
+{w:"ammeter",p:"/ˈæmiːtə(r)/",c:"电流表",e:"The ammeter shows the electric current.",t:"电流表显示电流。",g:"1.3 Electric"},
+{w:"continuously",p:"/kənˈtɪnjuəsli/",c:"连续不断地",e:"The generator works continuously when the engine runs.",t:"发动机运转时，发电机持续工作。",g:"1.3 Electric"},
+{w:"security",p:"/səˈkjʊərəti/",c:"安全性",e:"Airbags improve the security of the car.",t:"安全气囊提高汽车的安全性。",g:"1.3 Electric"},
+{w:"convenience",p:"/kənˈviːniəns/",c:"便利性",e:"Electric windows add convenience for the driver.",t:"电动车窗为驾驶员增加便利性。",g:"1.3 Electric"},
+{w:"ignition switch",p:"/ɪɡˈnɪʃn swɪtʃ/",c:"点火开关",e:"Turn the ignition switch to start the car.",t:"转动点火开关来启动车辆。",g:"1.3 Electric"},
+{w:"cruise system",p:"/kruːz ˈsɪstəm/",c:"巡航系统",e:"The cruise system keeps the car at a steady speed.",t:"巡航系统让汽车保持稳定速度。",g:"1.3 Electric"},
+// === 1.4 Car Body ===
+{w:"car body",p:"/kɑː ˈbɒdi/",c:"车身",e:"The car body carries people, luggage, and cargo.",t:"车身承载人员、行李和货物。",g:"1.4 Body"},
+{w:"driver compartment",p:"/ˈdraɪvə kəmˈpɑːtmənt/",c:"驾驶室",e:"The driver sits in the driver compartment.",t:"驾驶员坐在驾驶室里。",g:"1.4 Body"},
+{w:"passenger compartment",p:"/ˈpæsɪndʒə/",c:"乘员舱",e:"The passenger compartment should be safe and comfortable.",t:"乘员舱应该安全且舒适。",g:"1.4 Body"},
+{w:"luggage compartment",p:"/ˈlʌɡɪdʒ/",c:"行李舱",e:"The luggage compartment is at the rear of many cars.",t:"很多汽车的行李舱在后部。",g:"1.4 Body"},
+{w:"integrated body",p:"/ˈɪntɪɡreɪtɪd ˈbɒdi/",c:"承载式车身",e:"An integrated body is common in family cars.",t:"承载式车身常见于家用汽车。",g:"1.4 Body"},
+{w:"frame",p:"/freɪm/",c:"车架",e:"The frame supports the car structure.",t:"车架支撑汽车结构。",g:"1.4 Body"},
+{w:"welding",p:"/ˈweldɪŋ/",c:"焊接",e:"Welding is used to join body parts together.",t:"焊接用于连接车身部件。",g:"1.4 Body"},
+{w:"riveting",p:"/ˈrɪvɪtɪŋ/",c:"铆接",e:"Riveting is another way to connect metal parts.",t:"铆接是连接金属部件的另一种方式。",g:"1.4 Body"},
+{w:"door handle",p:"/dɔː ˈhændl/",c:"门把手",e:"The driver pulls the door handle to open the door.",t:"驾驶员拉门把手开门。",g:"1.4 Body"},
+{w:"hinge",p:"/hɪndʒ/",c:"铰链",e:"The hinge lets the door open smoothly.",t:"铰链让车门顺畅开启。",g:"1.4 Body"},
+{w:"curved glass",p:"/kɜːvd ɡlɑːs/",c:"曲面玻璃",e:"Curved glass gives the car a modern look.",t:"曲面玻璃让汽车看起来更现代。",g:"1.4 Body"},
+{w:"wind resistance",p:"/wɪnd rɪˈzɪstəns/",c:"风阻",e:"Good body design reduces wind resistance.",t:"良好的车身设计能降低风阻。",g:"1.4 Body"},
+{w:"seat",p:"/siːt/",c:"座椅",e:"The seat supports the driver's body.",t:"座椅支撑驾驶员的身体。",g:"1.4 Body"},
+{w:"backrest",p:"/ˈbækreɪst/",c:"靠背",e:"A good backrest helps reduce tiredness.",t:"好的靠背有助于减轻疲劳。",g:"1.4 Body"},
+{w:"cushion",p:"/ˈkʊʃən/",c:"坐垫",e:"The cushion makes the seat softer.",t:"坐垫让座椅更柔软。",g:"1.4 Body"},
+{w:"compartment",p:"/kəmˈpɑːtmənt/",c:"隔间",e:"The luggage compartment is large enough for bags.",t:"行李舱足够大，可以放包。",g:"1.4 Body"},
+{w:"weld",p:"/weld/",c:"焊接",e:"They weld the body panels carefully.",t:"他们仔细焊接车身板件。",g:"1.4 Body"},
+{w:"rivet",p:"/ˈrɪvɪt/",c:"铆钉；铆接",e:"Workers rivet the metal parts together.",t:"工人把金属部件铆接在一起。",g:"1.4 Body"},
+{w:"angle",p:"/ˈæŋɡl/",c:"角度",e:"You can change the seat angle easily.",t:"你可以轻松调整座椅角度。",g:"1.4 Body"},
+{w:"space utilization",p:"/speɪs ˌjuːtɪlaɪˈzeɪʃn/",c:"空间利用率",e:"Good space utilization makes the cabin roomier.",t:"良好的空间利用率让车内更宽敞。",g:"1.4 Body"},
+];
+
+const CATS=["全部","1.1 Engine","1.2 Chassis","1.3 Electric","1.4 Body"];
+const CL={"全部":"全部","1.1 Engine":"🔧 发动机","1.2 Chassis":"🛞 底盘","1.3 Electric":"⚡ 电气","1.4 Body":"🚗 车身"};
+const MODES=[{id:"card",l:"📇 卡片"},{id:"spell",l:"✍️ 拼写"},{id:"sent",l:"📝 例句填空"},{id:"def",l:"📖 解释选择"},{id:"listen",l:"🎧 听音辨意"},{id:"cn2en",l:"🀄 中文选词"},{id:"build",l:"🔧 造句"},{id:"review",l:"📋 复习"},{id:"dict",l:"🏫 课堂听写"}];
+
+let M="card",C="全部",I=0,F=false;
+let Q=[],qi=0,qa=null,qs={r:0,w:0},qd=false;
+let dW=[],di=0,ds="idle",dSpd=4000,dShow=false,dT=null,dTp="word";
+
+function sp(t,r=0.78){if('speechSynthesis'in window){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=r;speechSynthesis.speak(u)}}
+function sh(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function gf(){return C==="全部"?W:W.filter(x=>x.g===C)}
+function pk(n,ex){return sh(W.filter(x=>x!==ex)).slice(0,n)}
+function es(s){return s.replace(/'/g,"\\'")}
+
+function iq(t){Q=sh(gf()).slice(0,Math.min(20,gf().length));qi=0;qa=null;qs={r:0,w:0};qd=false;M=t;R()}
+function R(){
+document.getElementById("mBar").innerHTML=MODES.map(m=>`<button class="tb ${M===m.id?'on':''}" onclick="${['spell','sent','def','listen','cn2en','build'].includes(m.id)?`iq('${m.id}')`:`sM('${m.id}')`}">${m.l}</button>`).join("");
+const sc=["card","review","dict"].includes(M);
+document.getElementById("cBar").innerHTML=sc?CATS.map(c=>{const n=c==="全部"?W.length:W.filter(x=>x.g===c).length;return`<button class="tb tb2 ${C===c?'on':''}" onclick="sC('${c}')">${CL[c]}(${n})</button>`}).join(""):"";
+const a=document.getElementById("app"),f=gf();
+switch(M){case"card":rCard(a,f);break;case"review":rRev(a,f);break;case"dict":rDict(a,f);break;
+case"spell":rSpell(a);break;case"sent":rSent(a);break;case"def":rDef(a);break;
+case"listen":rLis(a);break;case"cn2en":rCn(a);break;case"build":rBld(a);break;}
+document.getElementById("ft").textContent=`Chapter 1 汽车基本结构 · ${W.length} 个专业词汇 · 浏览器TTS发音`;}
+
+function rCard(a,f){if(!f.length){a.innerHTML='<p style="text-align:center;color:var(--text3)">暂无</p>';return}
+const w=f[I%f.length];
+a.innerHTML=`<div class="mt"><span>${I+1}/${f.length}</span><span class="tg">${CL[w.g]||w.g}</span></div>
+<div class="pb"><div class="pf" style="width:${((I+1)/f.length)*100}%"></div></div>
+<div class="cd" onclick="F=!F;R()" style="cursor:pointer;min-height:300px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center">
+${!F?`<div style="font-size:36px;font-weight:700;margin-bottom:10px;letter-spacing:1px">${w.w}</div>
+<div class="ph" style="margin-bottom:8px;font-size:20px">${w.p}</div>
+<div class="sp" onclick="event.stopPropagation();sp('${es(w.w)}')">🔊</div>
+<p style="color:var(--text3);font-size:14px;margin-top:20px">👆 点击翻转查看释义</p>`
+:`<div class="cn" style="font-size:26px;margin-bottom:14px">${w.c}</div>
+<div class="ex" style="font-size:18px">📝 ${w.e}</div><div class="exc" style="font-size:15px">${w.t}</div>
+<div class="sp" style="margin-top:14px" onclick="event.stopPropagation();sp('${es(w.e)}',0.7)">🔊</div>
+<p style="color:var(--text3);font-size:14px;margin-top:14px">👆 点击翻转回正面</p>`}
+</div>
+<div class="br"><button class="bt" ${I===0?'disabled':''} onclick="I--;F=false;R()">← 上一个</button>
+<button class="bt" onclick="sp('${es(w.w)}');setTimeout(()=>sp('${es(w.e)}',0.7),2000)">🔊 连读</button>
+<button class="bt" ${I>=f.length-1?'disabled':''} onclick="I++;F=false;R()">下一个 →</button></div>`;}
+
+function SS(t,d,m){return`<div class="cd" style="text-align:center"><h3 style="margin-bottom:8px;font-size:22px">${t}</h3><p style="color:var(--text2);font-size:16px;margin-bottom:20px">${d}</p><button class="bt bp" style="font-size:18px;padding:14px 40px" onclick="iq('${m}')">开始练习 (${Math.min(20,gf().length)} 题)</button></div>`}
+function DS(){const p=Math.round((qs.r/Q.length)*100);return`<div class="cd" style="text-align:center"><div style="font-size:50px;margin-bottom:10px">${p>=80?'🎉':p>=60?'👍':'💪'}</div><h3 style="font-size:22px">完成!</h3><div style="font-size:44px;font-weight:700;color:${p>=80?'var(--green)':p>=60?'var(--yellow)':'var(--red)'};margin:10px 0">${p}%</div><p style="color:var(--text2);font-size:16px">✓${qs.r} ✗${qs.w} / ${Q.length}</p><div class="br"><button class="bt bp" onclick="iq('${M}')">再来一次</button><button class="bt" onclick="sM('card')">返回卡片</button></div></div>`}
+
+function rSpell(a){if(!Q.length){a.innerHTML=SS("✍️ 拼写模式","看中文释义+音标，拼写英文单词","spell");return}if(qd){a.innerHTML=DS();return}
+const w=Q[qi];a.innerHTML=`<div class="mt"><span>第 ${qi+1}/${Q.length} 题</span><span>✓${qs.r} ✗${qs.w}</span></div>
+<div class="pb"><div class="pf" style="width:${((qi+1)/Q.length)*100}%"></div></div>
+<div class="cd" style="text-align:center"><div class="cn" style="font-size:26px;margin-bottom:8px">${w.c}</div>
+<div class="ph" style="margin-bottom:6px;font-size:20px">${w.p}</div>
+<div class="sp sps" onclick="sp('${es(w.w)}')" style="margin:0 auto 16px">🔊</div>
+<input class="ip" id="qi" ${qa!==null?'disabled':''} placeholder="输入英文..." onkeydown="if(event.key==='Enter'){qa===null?chkS():nQ()}">
+${qa!==null?(qa?'<div class="rok">✓ Correct!</div>':`<div class="rno">✗ Wrong</div><div class="rans">答案: <span class="cn">${w.w}</span></div>`):''}
+<div class="br">${qa===null?'<button class="bt bp" onclick="chkS()">确认</button>':'<button class="bt bp" onclick="nQ()">下一题 →</button>'}</div></div>`;
+if(qa===null)setTimeout(()=>{const e=document.getElementById("qi");if(e)e.focus()},50);}
+
+function rSent(a){if(!Q.length){a.innerHTML=SS("📝 例句填空","例句挖空关键词，填入正确单词","sent");return}if(qd){a.innerHTML=DS();return}
+const w=Q[qi];const b=w.e.replace(new RegExp(w.w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi'),'______');
+a.innerHTML=`<div class="mt"><span>第 ${qi+1}/${Q.length} 题</span><span>✓${qs.r} ✗${qs.w}</span></div>
+<div class="pb"><div class="pf" style="width:${((qi+1)/Q.length)*100}%"></div></div>
+<div class="cd" style="text-align:center"><div class="sb" style="font-size:19px">${b}</div><div class="exc" style="margin-bottom:12px;font-size:15px">${w.t}</div>
+<div class="sp sps" onclick="sp('${es(w.e)}',0.7)" style="margin:0 auto 14px">🔊</div>
+<input class="ip" id="qi" ${qa!==null?'disabled':''} placeholder="输入缺少的单词..." onkeydown="if(event.key==='Enter'){qa===null?chkS():nQ()}">
+${qa!==null?(qa?'<div class="rok">✓ Correct!</div>':`<div class="rno">✗ Wrong</div><div class="rans">答案: <span class="cn">${w.w}</span></div>`):''}
+<div class="br">${qa===null?'<button class="bt bp" onclick="chkS()">确认</button>':'<button class="bt bp" onclick="nQ()">下一题 →</button>'}</div></div>`;
+if(qa===null)setTimeout(()=>{const e=document.getElementById("qi");if(e)e.focus()},50);}
+
+function rDef(a){if(!Q.length){a.innerHTML=SS("📖 解释选择","看英文，选正确中文释义","def");return}if(qd){a.innerHTML=DS();return}
+const w=Q[qi];if(!w._o1)w._o1=sh([w.c,...pk(3,w).map(x=>x.c)]);
+a.innerHTML=`<div class="mt"><span>第 ${qi+1}/${Q.length} 题</span><span>✓${qs.r} ✗${qs.w}</span></div>
+<div class="pb"><div class="pf" style="width:${((qi+1)/Q.length)*100}%"></div></div>
+<div class="cd" style="text-align:center"><div style="font-size:32px;font-weight:700;margin-bottom:6px">${w.w}</div>
+<div class="ph" style="margin-bottom:6px;font-size:18px">${w.p}</div>
+<div class="sp sps" onclick="sp('${es(w.w)}')" style="margin:0 auto 14px">🔊</div>
+<div class="og">${w._o1.map(o=>{let cl="op";if(qa!==null){cl+=" dis";if(o===w.c)cl+=" ok";else if(o===qa&&qa!==w.c)cl+=" no"}return`<div class="${cl}" onclick="chkC('${es(o)}','${es(w.c)}')">${o}</div>`}).join("")}</div>
+${qa!==null?`<div class="br"><button class="bt bp" onclick="nQ()">下一题 →</button></div>`:''}</div>`;}
+
+function rLis(a){if(!Q.length){a.innerHTML=SS("🎧 听音辨意","听发音，选正确中文意思","listen");return}if(qd){a.innerHTML=DS();return}
+const w=Q[qi];if(!w._o2)w._o2=sh([w.c,...pk(3,w).map(x=>x.c)]);
+a.innerHTML=`<div class="mt"><span>第 ${qi+1}/${Q.length} 题</span><span>✓${qs.r} ✗${qs.w}</span></div>
+<div class="pb"><div class="pf" style="width:${((qi+1)/Q.length)*100}%"></div></div>
+<div class="cd" style="text-align:center"><p style="color:var(--text2);font-size:16px;margin-bottom:14px">听发音，选择正确中文意思</p>
+<div class="sp" onclick="sp('${es(w.w)}')" style="width:64px;height:64px;font-size:28px;margin:0 auto 18px">🔊</div>
+${qa!==null?`<div style="font-size:24px;font-weight:700;margin-bottom:10px">${w.w}</div>`:'<p style="color:var(--text3);font-size:14px;margin-bottom:10px">点击按钮听发音</p>'}
+<div class="og">${w._o2.map(o=>{let cl="op";if(qa!==null){cl+=" dis";if(o===w.c)cl+=" ok";else if(o===qa&&qa!==w.c)cl+=" no"}return`<div class="${cl}" onclick="chkC('${es(o)}','${es(w.c)}')">${o}</div>`}).join("")}</div>
+${qa!==null?`<div class="br"><button class="bt bp" onclick="nQ()">下一题 →</button></div>`:''}</div>`;}
+
+function rCn(a){if(!Q.length){a.innerHTML=SS("🀄 中文选词","看中文，选正确英文单词","cn2en");return}if(qd){a.innerHTML=DS();return}
+const w=Q[qi];if(!w._o3)w._o3=sh([w.w,...pk(3,w).map(x=>x.w)]);
+a.innerHTML=`<div class="mt"><span>第 ${qi+1}/${Q.length} 题</span><span>✓${qs.r} ✗${qs.w}</span></div>
+<div class="pb"><div class="pf" style="width:${((qi+1)/Q.length)*100}%"></div></div>
+<div class="cd" style="text-align:center"><div class="cn" style="font-size:28px;margin-bottom:18px">${w.c}</div>
+<div class="og">${w._o3.map(o=>{let cl="op";if(qa!==null){cl+=" dis";if(o===w.w)cl+=" ok";else if(o===qa&&qa!==w.w)cl+=" no"}return`<div class="${cl}" onclick="chkC('${es(o)}','${es(w.w)}')">${o}</div>`}).join("")}</div>
+${qa!==null?`<div class="br"><button class="bt bp" onclick="nQ()">下一题 →</button></div>`:''}</div>`;}
+
+function rBld(a){if(!Q.length){a.innerHTML=SS("🔧 造句模式","用给定单词造句，查看参考例句","build");return}if(qd){a.innerHTML=DS();return}
+const w=Q[qi];a.innerHTML=`<div class="mt"><span>第 ${qi+1}/${Q.length} 题</span><span>已完成 ${qi}</span></div>
+<div class="pb"><div class="pf" style="width:${((qi+1)/Q.length)*100}%"></div></div>
+<div class="cd" style="text-align:center"><p style="color:var(--text2);font-size:15px;margin-bottom:6px">请用下面的单词造一个英文句子</p>
+<div style="font-size:30px;font-weight:700;margin-bottom:6px">${w.w}</div>
+<div class="ph" style="margin-bottom:4px;font-size:18px">${w.p}</div>
+<div class="cn" style="font-size:18px;margin-bottom:14px">${w.c}</div>
+<textarea id="qi" style="background:var(--bg);border:2px solid var(--border);border-radius:10px;padding:12px;color:var(--text);font-size:17px;width:100%;height:70px;outline:none;font-family:inherit;resize:none" placeholder="写你的句子..."></textarea>
+${qa!==null?`<div style="margin-top:14px;text-align:left"><p style="color:var(--accent);font-size:14px;margin-bottom:4px">📝 参考例句:</p>
+<div class="sb" style="font-size:17px">${w.e}</div><div class="exc" style="font-size:14px">${w.t}</div>
+<div class="sp sps" onclick="sp('${es(w.e)}',0.7)" style="margin:8px auto 0">🔊</div></div>`:''}
+<div class="br">${qa===null?'<button class="bt bp" onclick="qa=true;qs.r++;R()">查看参考 →</button>':'<button class="bt bp" onclick="nQ()">下一题 →</button>'}</div></div>`;}
+
+function rRev(a,f){a.innerHTML=`<p style="text-align:center;color:var(--text2);font-size:15px;margin-bottom:12px">共 ${f.length} 个词汇 · 点击🔊听发音</p>
+${f.map(w=>`<div class="cd" style="padding:12px 16px;margin-bottom:6px">
+<div class="ri"><div class="sp sps" onclick="sp('${es(w.w)}')">🔊</div>
+<span class="rw">${w.w}</span><span class="rp">${w.p}</span><span class="rc">${w.c}</span><span class="tg">${CL[w.g]||w.g}</span></div>
+<div style="padding:3px 48px;font-size:14px;color:var(--text2)">${w.e} <span style="color:var(--text3)">${w.t}</span>
+<span class="sp sps" style="width:24px;height:24px;font-size:11px;vertical-align:middle;margin-left:4px" onclick="sp('${es(w.e)}',0.7)">🔈</span></div></div>`).join("")}`;}
+
+function rDict(a){const f=gf();
+a.innerHTML=`<div class="cd" style="text-align:center">
+<h3 style="margin-bottom:10px;font-size:22px">🏫 课堂听写模式</h3>
+<p style="color:var(--text2);font-size:15px;margin-bottom:16px">老师播放音频，学生在纸上听写。支持自动播放和手动控制。</p>
+<div class="br" style="margin-bottom:14px">
+<button class="bt bp" onclick="dSt('word')">▶ 听写单词</button>
+<button class="bt bp" onclick="dSt('sentence')">▶ 听写例句</button>
+<button class="bt bp" onclick="dSt('full')">▶ 单词+例句</button>
+<button class="bt" onclick="dSp()">⏹ 停止</button></div>
+<div style="margin-bottom:12px">
+<label style="color:var(--text2);font-size:14px">间隔: </label>
+<select id="dSpdS" onchange="dSpd=+this.value" style="background:var(--bg);border:1px solid var(--border);border-radius:6px;padding:5px 8px;color:var(--text);font-family:inherit;font-size:14px">
+<option value="3000" ${dSpd===3000?'selected':''}>3秒</option><option value="4000" ${dSpd===4000?'selected':''}>4秒</option>
+<option value="6000" ${dSpd===6000?'selected':''}>6秒</option><option value="8000" ${dSpd===8000?'selected':''}>8秒</option>
+<option value="10000">10秒</option></select>
+<label style="color:var(--text2);font-size:14px;margin-left:14px">数量: </label>
+<select id="dCntS" style="background:var(--bg);border:1px solid var(--border);border-radius:6px;padding:5px 8px;color:var(--text);font-family:inherit;font-size:14px">
+<option value="10">10</option><option value="15">15</option><option value="20" selected>20</option><option value="0">全部(${f.length})</option></select></div>
+<div style="color:var(--text2);font-size:15px;margin-bottom:12px">${ds==="idle"?"点击上方按钮开始听写":`正在播放 ${di+1}/${dW.length}`}</div>
+<div style="min-height:90px">${ds!=="idle"&&dW[di]?`
+<div style="color:var(--accent);font-size:15px;margin-bottom:4px">第 ${di+1} 个</div>
+${dShow?`<div style="font-size:32px;font-weight:700">${dW[di].w}</div><div class="ph" style="margin-top:4px;font-size:18px">${dW[di].p}</div><div class="cn" style="font-size:18px;margin-top:4px">${dW[di].c}</div>`:'<div style="color:var(--text3);font-size:18px">🔊 正在播放...</div>'}`:''}</div>
+<div class="br"><button class="bt" onclick="dShow=!dShow;R()">👁 ${dShow?'隐藏':'显示'}答案</button>
+<button class="bt" onclick="dPv()">⏮ 上一个</button><button class="bt" onclick="dPl()">🔄 重播</button><button class="bt" onclick="dNx()">⏭ 下一个</button></div></div>`;}
+
+function sM(m){M=m;I=0;F=false;if(m==="dict"){ds="idle";dSp()}Q=[];qi=0;qa=null;R()}
+function sC(c){C=c;I=0;F=false;R()}
+function chkS(){const inp=document.getElementById("qi");if(!inp)return;const ok=inp.value.trim().toLowerCase()===Q[qi].w.toLowerCase();qa=ok;if(ok)qs.r++;else qs.w++;R()}
+function chkC(ch,co){if(qa!==null)return;qa=ch;if(ch===co)qs.r++;else qs.w++;R()}
+function nQ(){if(qi+1>=Q.length)qd=true;else{qi++;qa=null}R()}
+function dSt(t){dSp();dTp=t;const f=gf();const cs=document.getElementById("dCntS");let n=cs?+cs.value:20;if(n===0)n=f.length;dW=sh(f).slice(0,Math.min(n,f.length));di=0;ds="playing";dShow=false;R();dPl()}
+function dSp(){if(dT)clearTimeout(dT);dT=null;ds="idle";speechSynthesis.cancel()}
+function dPl(){if(!dW[di])return;speechSynthesis.cancel();const w=dW[di];
+if(dTp==="word"){sp(w.w,0.7);dT=setTimeout(()=>sp(w.w,0.7),2000)}
+else if(dTp==="sentence"){sp(w.e,0.65);dT=setTimeout(()=>sp(w.e,0.65),4000)}
+else{sp(w.w,0.7);dT=setTimeout(()=>{sp(w.w,0.7);setTimeout(()=>sp(w.e,0.65),2500)},2000)}R()}
+function dNx(){if(di<dW.length-1){di++;dPl()}else{ds="idle";R()}}
+function dPv(){if(di>0){di--;dPl()}}
+R();
+</script>
+</body>
+</html>
